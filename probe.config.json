@@ -1,0 +1,1 @@
+{"server": "127.0.0.1:8099", "skip": ["android|websocket|A\\@B", "android|websocket|B\\@A"]}
